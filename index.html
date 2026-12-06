@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="lovense-emu → Just The Tip" />
   <meta name="twitter:description" content="Short URL redirect to Just The Tip. Not financial advice." />
-  <meta http-equiv="refresh" content="2; url=https://ihelpmaybe.github.io/Just-The-Tip/" />
+  <meta id="le-refresh" http-equiv="refresh" content="2; url=https://ihelpmaybe.github.io/Just-The-Tip/" />
   <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=7" />
 </head>
 <body data-ihmb-site="lovense-emu">
@@ -29,10 +29,17 @@
   <div id="ihmb-footer" data-ihmb-site="lovense-emu"></div>
   <script src="https://ihelpmaybe.github.io/footer.js?v=7" defer></script>
   <script>
-    // Brief delay so shared footer + visit pixel can load before bounce.
-    setTimeout(function () {
-      location.replace("https://ihelpmaybe.github.io/Just-The-Tip/");
-    }, 1200);
+    // ?stay=1 keeps the stub up for device checks; default still bounces to Just The Tip.
+    (function () {
+      if (/(?:^|[?&])stay=1(?:&|$)/.test(location.search || "")) {
+        var m = document.getElementById("le-refresh");
+        if (m) m.parentNode.removeChild(m);
+        return;
+      }
+      setTimeout(function () {
+        location.replace("https://ihelpmaybe.github.io/Just-The-Tip/");
+      }, 1200);
+    })();
   </script>
 </body>
 </html>
