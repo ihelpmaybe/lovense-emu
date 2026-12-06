@@ -1,0 +1,89 @@
+{
+  "url": "https://ihelpmaybe.github.io/lovense-emu/?stay=1",
+  "results": [
+    {
+      "slot": "phone-narrow",
+      "w": 360,
+      "h": 800,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-phone-narrow.png"
+    },
+    {
+      "slot": "phone-tall",
+      "w": 390,
+      "h": 844,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-phone-tall.png"
+    },
+    {
+      "slot": "phone-wide",
+      "w": 430,
+      "h": 932,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-phone-wide.png"
+    },
+    {
+      "slot": "fold-cover",
+      "w": 280,
+      "h": 653,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-fold-cover.png"
+    },
+    {
+      "slot": "fold-inner",
+      "w": 717,
+      "h": 512,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-fold-inner.png"
+    },
+    {
+      "slot": "tablet",
+      "w": 768,
+      "h": 1024,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-tablet.png"
+    },
+    {
+      "slot": "tablet-land",
+      "w": 1024,
+      "h": 768,
+      "status": 200,
+      "dark": true,
+      "nfa": true,
+      "stub": true,
+      "footer": true,
+      "pass": true,
+      "shot": "lovense-emu\\teach\\_viewport\\live-tablet-land.png"
+    }
+  ]
+}
