@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "lovense-emu",
+  "name": "lovense-emu",
+  "visit_slug": "lovense-emu",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/lovense-emu",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/lovense-emu/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": [],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Redirect stub to Just The Tip. Not an emulator host."
+}

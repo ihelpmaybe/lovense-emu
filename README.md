@@ -1,8 +1,13 @@
 # lovense-emu
 
-Public redirect stub. The live emulator path is **Just The Tip**.
+Public **redirect stub**. This repository is not an emulator host.
 
-- Live: https://ihelpmaybe.github.io/lovense-emu/ → https://ihelpmaybe.github.io/Just-The-Tip/
+The live tip-to-buzz app (Lovense / Intiface path) is **Just The Tip**.
+
+- Live short URL: https://ihelpmaybe.github.io/lovense-emu/ → https://ihelpmaybe.github.io/Just-The-Tip/
 - Product repo: [Just-The-Tip](https://github.com/ihelpmaybe/Just-The-Tip)
+- License: MIT
 
-This repository stays as a short URL / hub tile target. Do not put secrets or personal paths here.
+Open the Just The Tip link above for the real app. Do not put secrets or personal paths in this stub repo.
+
+Not financial advice.
